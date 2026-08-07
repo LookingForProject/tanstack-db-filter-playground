@@ -1,0 +1,289 @@
+:root {
+  color-scheme: dark;
+  font-family: system-ui, sans-serif;
+}
+
+body {
+  margin: 0;
+  background: #16181d;
+  color: #e6e6e6;
+}
+
+.app {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 2rem 1.5rem 4rem;
+}
+
+h1 {
+  font-size: 1.4rem;
+}
+
+section {
+  margin-top: 2rem;
+}
+
+h2 {
+  font-size: 1.05rem;
+  border-bottom: 1px solid #2c2f36;
+  padding-bottom: 0.4rem;
+}
+
+table {
+  border-collapse: collapse;
+  font-size: 0.85rem;
+}
+
+td, th {
+  padding: 0.25rem 0.75rem 0.25rem 0;
+  text-align: left;
+}
+
+.task-table td, .task-table th {
+  border-bottom: 1px solid #23262c;
+}
+
+button {
+  background: #2b6cb0;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  padding: 0.5rem 0.9rem;
+  cursor: pointer;
+  font-size: 0.85rem;
+}
+
+button:hover {
+  background: #3182ce;
+}
+
+.mutation-log {
+  font-family: ui-monospace, monospace;
+  font-size: 0.8rem;
+  color: #9ae6b4;
+}
+
+code {
+  color: #90cdf4;
+}
+
+.dataset-line {
+  color: #a0a4ad;
+  font-size: 0.85rem;
+}
+
+.index-mode-line {
+  font-size: 0.85rem;
+}
+
+.index-mode-line a {
+  color: #63b3ed;
+}
+
+.strategy-picker {
+  display: flex;
+  gap: 1rem;
+}
+
+.strategy-picker label {
+  display: flex;
+  flex-direction: column;
+  gap: 0.2rem;
+  padding: 0.6rem 0.8rem;
+  border: 1px solid #2c2f36;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 0.85rem;
+  max-width: 20rem;
+}
+
+.strategy-picker label.strategy-on {
+  border-color: #3182ce;
+  background: #1c2733;
+}
+
+.strategy-picker span {
+  color: #a0a4ad;
+  font-size: 0.78rem;
+}
+
+.filter-panel {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.facet-row {
+  display: flex;
+  align-items: baseline;
+  gap: 0.6rem;
+}
+
+.op-toggle {
+  background: none;
+  border: none;
+  color: #a0a4ad;
+  font-size: 0.8rem;
+  width: 6.5rem;
+  text-align: right;
+  padding: 0;
+  cursor: pointer;
+  flex-shrink: 0;
+}
+
+.op-toggle:disabled {
+  cursor: default;
+}
+
+.op-toggle.op-not {
+  color: #fc8181;
+  font-weight: 600;
+}
+
+.chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.3rem;
+}
+
+.chip {
+  background: #22262d;
+  color: #c8ccd4;
+  border: 1px solid #2c2f36;
+  border-radius: 999px;
+  padding: 0.15rem 0.6rem;
+  font-size: 0.78rem;
+}
+
+.chip:hover {
+  background: #2a2f38;
+}
+
+.chip.chip-on {
+  background: #2b6cb0;
+  border-color: #3182ce;
+  color: white;
+}
+
+.facet-row input {
+  background: #1c1f25;
+  border: 1px solid #2c2f36;
+  border-radius: 6px;
+  color: #e6e6e6;
+  padding: 0.3rem 0.6rem;
+  font-size: 0.82rem;
+  width: 22rem;
+}
+
+.applied-term {
+  color: #9ae6b4;
+  font-size: 0.78rem;
+}
+
+.clear-filters {
+  align-self: flex-start;
+  background: #3a2126;
+  border: 1px solid #63272f;
+  margin-top: 0.3rem;
+}
+
+.clear-filters:hover {
+  background: #4a262d;
+}
+
+.latest-measurement {
+  font-size: 0.9rem;
+}
+
+.log-scroll {
+  max-height: 16rem;
+  overflow-y: auto;
+  border: 1px solid #23262c;
+  border-radius: 6px;
+}
+
+.log-table {
+  width: 100%;
+  font-size: 0.78rem;
+}
+
+.log-table th {
+  position: sticky;
+  top: 0;
+  background: #1c1f25;
+}
+
+.log-table td, .log-table th {
+  padding: 0.25rem 0.6rem;
+  border-bottom: 1px solid #23262c;
+}
+
+.filter-summary {
+  max-width: 24rem;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.sample-note {
+  color: #a0a4ad;
+  font-size: 0.8rem;
+}
+
+.board {
+  display: flex;
+  gap: 0.7rem;
+  align-items: flex-start;
+  overflow-x: auto;
+}
+
+.board-column {
+  flex: 1 1 0;
+  min-width: 11rem;
+  background: #1b1e24;
+  border: 1px solid #23262c;
+  border-radius: 8px;
+  padding: 0.5rem 0.6rem;
+}
+
+.board-column h3 {
+  font-size: 0.85rem;
+  margin: 0.2rem 0 0.6rem;
+}
+
+.column-count {
+  color: #a0a4ad;
+  font-weight: 400;
+  font-size: 0.78rem;
+}
+
+.cards {
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+}
+
+.card {
+  background: #22262d;
+  border: 1px solid #2c2f36;
+  border-radius: 6px;
+  padding: 0.4rem 0.5rem;
+  font-size: 0.78rem;
+}
+
+.card-id {
+  color: #a0a4ad;
+  margin-right: 0.4rem;
+}
+
+.card-blocked {
+  color: #fc8181;
+  font-size: 0.7rem;
+  border: 1px solid #63272f;
+  border-radius: 4px;
+  padding: 0 0.3rem;
+}
+
+.card-title {
+  margin-top: 0.15rem;
+}
